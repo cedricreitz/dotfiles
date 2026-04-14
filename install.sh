@@ -20,3 +20,4 @@ zsh -c 'git clone --depth=1 https://github.com/romkatv/powerlevel10k.git \
 
 # Copy your custom .zshrc into place
 cp ./.zshrc ~/
+cp ./.p10k.zsh ~/
